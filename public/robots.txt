@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://predictabilitypartners.com/sitemap-index.xml
