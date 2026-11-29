@@ -6,8 +6,8 @@ import { getCollection } from 'astro:content';
 const posts = (await getCollection('blog', (e) => !e.data.draft)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
-<Base title="Moving the Line" description="Every business decision lands somewhere on this line. Each post takes one topic and asks: how does this move the line?">
-  <PageHead title="Moving the Line" lede="Every business decision lands somewhere on this line. Each post takes one topic and asks: how does this move the line?" />
+<Base title="Moving the Line" description="Every business decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?">
+  <PageHead title="Moving the Line" lede="Every business decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?" />
   <section class="line-wrap">
     <div class="wrap"><TheLine /></div>
   </section>

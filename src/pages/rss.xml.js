@@ -7,7 +7,7 @@ export async function GET(context) {
     .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
   return rss({
     title: `Moving the Line | ${site.name}`,
-    description: 'Every business decision lands somewhere on this line. Each post takes one topic and asks: how does this move the line?',
+    description: 'Every business decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?',
     site: context.site,
     items: posts.map((p) => ({
       title: p.data.title,
