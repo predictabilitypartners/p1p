@@ -1,6 +1,6 @@
 # Moving the Line: how to publish a post
 
-Each post takes one topic, places it on The Line, and asks: how does this move the line?
+Each post takes one topic, places it on The Line, and answers: how does it move the line?
 
 **The Line:** Customer Economics → Contribution Margin → Predictable, Profitable Revenue → Enterprise Value → Exit Value
 
