@@ -8,6 +8,16 @@ const year = new Date().getFullYear();
       <img src="/brand/wordmark-white.svg" alt={site.name} width="208" height="60" class="wm" />
       <div class="cols">
         <div>
+          <p class="label">Social</p>
+          <ul class="social">
+            <li>
+              <a href={site.linkedin || '#'} aria-label="LinkedIn" {...(site.linkedin ? { rel: 'noopener', target: '_blank' } : { 'aria-disabled': 'true', onclick: 'return false' })}>
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div>
           <p class="label">Site</p>
           <ul>
             {site.showBlog && <li><a href="/blog/">Blog</a></li>}
@@ -17,7 +27,6 @@ const year = new Date().getFullYear();
           <p class="label">Contact</p>
           <ul>
             <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
-            {site.linkedin && <li><a href={site.linkedin} rel="noopener">LinkedIn</a></li>}
           </ul>
         </div>
       </div>
@@ -42,6 +51,7 @@ const year = new Date().getFullYear();
   a { text-decoration: none; color: var(--night-ink); font-size: 15px; }
   a:hover { opacity: .6; }
   .bottom { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 24px; font-size: 13px; color: var(--night-ink-2); }
+  .social a { display: inline-flex; padding: 2px 0; }
   .legal { display: flex; gap: 24px; margin: 0; flex-wrap: wrap; }
   .legal a { font-size: 13px; color: var(--night-ink-2); }
 </style>

@@ -12,7 +12,7 @@ export const site = {
 
   // Contact
   email: 'hello@predictabilitypartners.com', // TODO: confirm the address you want public
-  linkedin: '', // TODO: your LinkedIn profile URL. Hidden while empty.
+  linkedin: '', // TODO: your LinkedIn profile URL. The footer icon does nothing until this is set.
   governingState: 'South Dakota', // used in Terms of Use
 
   // Booking (Cal.com inline embed)
