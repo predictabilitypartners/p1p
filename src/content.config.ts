@@ -25,6 +25,7 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.coerce.date(),
+    line: z.number().min(0).max(4).optional(), // red dot position on The Line, 0 to 4
     draft: z.boolean().default(false),
   }),
 });

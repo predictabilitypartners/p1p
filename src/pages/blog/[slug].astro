@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CtaBand from '../../components/CtaBand.astro';
+import TheLine from '../../components/TheLine.astro';
 import { getCollection, render } from 'astro:content';
 export async function getStaticPaths() {
   const posts = await getCollection('blog', (e) => !e.data.draft);
@@ -17,6 +18,12 @@ const date = p.data.date.toLocaleDateString('en-US', { year: 'numeric', month: '
         <a href="/blog/" class="label back">← Blog</a>
         <h1>{p.data.title}</h1>
         <time class="label" datetime={p.data.date.toISOString()}>{date}</time>
+        {typeof p.data.line === 'number' && (
+          <div class="where">
+            <p class="label">Where this sits on the line</p>
+            <TheLine position={p.data.line} />
+          </div>
+        )}
       </div>
     </header>
     <div class="wrap narrow body prose"><Content /></div>
@@ -28,5 +35,7 @@ const date = p.data.date.toLocaleDateString('en-US', { year: 'numeric', month: '
   .head { padding: clamp(48px, 8vw, 112px) 0 40px; }
   .back { text-decoration: none; }
   h1 { margin: 32px 0 24px; font-size: clamp(32px, 4.4vw, 56px); }
+  .where { margin-top: 48px; padding-bottom: 40px; border-bottom: 1px solid var(--rule); display: grid; gap: 22px; }
+  .head { padding-bottom: 48px; }
   .body { padding-bottom: var(--section); font-size: 18px; }
 </style>

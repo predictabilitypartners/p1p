@@ -1,0 +1,91 @@
+---
+/**
+ * The "Moving the Line" ray.
+ * position: where the red dot sits, from 0 to 4 (decimals allowed).
+ *   0 Customer Economics, 1 Contribution Margin, 2 Predictable, Profitable Revenue,
+ *   3 Enterprise Value, 4 Exit Value. Omit for the plain line.
+ * mini: small version with no labels (used in the post list).
+ */
+interface Props { position?: number; mini?: boolean; }
+const { position, mini = false } = Astro.props;
+const POINTS = [
+  ['Customer', 'Economics'],
+  ['Contribution', 'Margin'],
+  ['Predictable,', 'Profitable Revenue'],
+  ['Enterprise', 'Value'],
+  ['Exit', 'Value'],
+];
+const has = typeof position === 'number';
+const p = has ? Math.min(4, Math.max(0, position!)) : 0;
+---
+<div
+  class:list={['tl', { mini, 'has-dot': has }]}
+  style={`--p:${p}`}
+  role="img"
+  aria-label={has
+    ? `The line from Customer Economics to Exit Value, with this topic marked near ${POINTS[Math.round(p)].join(' ').replace(',', '')}`
+    : 'The line: Customer Economics, Contribution Margin, Predictable, Profitable Revenue, Enterprise Value, Exit Value'}
+>
+  <div class="rail">
+    {has && <span class="fill"></span>}
+    {has && <span class="dot"></span>}
+  </div>
+  <ol class="ticks">
+    {POINTS.map((l, i) => (
+      <li style={`--i:${i}`}>{!mini && <span class="lbl">{l[0]} <br />{l[1]}</span>}</li>
+    ))}
+  </ol>
+</div>
+
+<style>
+  .tl {
+    --a: 6%;          /* where the first tick sits */
+    --span: 84%;      /* distance from first to last tick */
+    --c: var(--ink);
+    --muted: var(--rule);
+    --red: #d6341f;
+    position: relative;
+    height: 96px;
+  }
+  .rail { position: absolute; left: 0; right: 0; top: 14px; height: 1.5px; background: var(--muted); }
+  .rail::after { /* ray arrowhead */
+    content: ''; position: absolute; right: 0; top: 50%;
+    width: 10px; height: 10px; border-top: 1.5px solid var(--muted); border-right: 1.5px solid var(--muted);
+    transform: translateY(-50%) rotate(45deg); transform-origin: center;
+  }
+  .fill { position: absolute; left: 0; top: -0.5px; height: 2.5px; background: var(--c); width: calc(var(--a) + var(--p) / 4 * var(--span)); }
+  .dot {
+    position: absolute; top: 50%; left: calc(var(--a) + var(--p) / 4 * var(--span));
+    width: 16px; height: 16px; border-radius: 50%; background: var(--red);
+    transform: translate(-50%, -50%); z-index: 2;
+    box-shadow: 0 0 0 4px var(--paper);
+  }
+  .ticks { list-style: none; margin: 0; padding: 0; }
+  .ticks li { position: absolute; top: 4px; left: calc(var(--a) + var(--i) / 4 * var(--span)); width: 0; }
+  .ticks li::before { content: ''; position: absolute; left: -0.75px; top: 0; width: 1.5px; height: 21px; background: var(--c); }
+  .lbl {
+    position: absolute; top: 36px; left: 0; transform: translateX(-50%);
+    width: max-content; text-align: center; font-size: 15px; line-height: 1.35; color: var(--c);
+  }
+
+  /* Mini: no labels, small */
+  .mini { height: 22px; width: 168px; }
+  .mini .rail { top: 10px; }
+  .mini .rail::after { width: 7px; height: 7px; }
+  .mini .ticks li { top: 4px; }
+  .mini .ticks li::before { height: 13px; }
+  .mini .dot { width: 10px; height: 10px; box-shadow: 0 0 0 3px var(--paper); }
+
+  /* Phones: turn the full-size line vertical so the labels fit */
+  @media (max-width: 640px) {
+    .tl:not(.mini) { height: 340px; }
+    .tl:not(.mini) .rail { left: 14px; right: auto; top: 0; bottom: 0; width: 1.5px; height: auto; }
+    .tl:not(.mini) .rail::after { right: auto; left: 50%; top: auto; bottom: 0; transform: translateX(-50%) rotate(135deg); }
+    .tl:not(.mini) .fill { left: -0.5px; top: 0; width: 2.5px; height: calc(var(--a) + var(--p) / 4 * var(--span)); }
+    .tl:not(.mini) .dot { left: 50%; top: calc(var(--a) + var(--p) / 4 * var(--span)); }
+    .tl:not(.mini) .ticks li { left: 4px; top: calc(var(--a) + var(--i) / 4 * var(--span)); height: 0; width: auto; }
+    .tl:not(.mini) .ticks li::before { left: 0; top: -0.75px; width: 21px; height: 1.5px; }
+    .tl:not(.mini) .lbl { top: 0; left: 36px; transform: translateY(-50%); text-align: left; }
+    .tl:not(.mini) .lbl br { display: none; }
+  }
+</style>

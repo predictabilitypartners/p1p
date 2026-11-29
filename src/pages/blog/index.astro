@@ -1,19 +1,26 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
+import TheLine from '../../components/TheLine.astro';
 import { getCollection } from 'astro:content';
 const posts = (await getCollection('blog', (e) => !e.data.draft)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
-<Base title="Blog" description="Notes on predictable, profitable growth for B2C businesses.">
-  <PageHead label="Blog" title="Notes on predictable, profitable growth." />
-  <section class="section">
+<Base title="Moving the Line" description="Every business decision lands somewhere on this line. Each post takes one topic and asks: how does this move the line?">
+  <PageHead label="Blog" title="Moving the Line" lede="Every business decision lands somewhere on this line. Each post takes one topic and asks: how does this move the line?" />
+  <section class="line-wrap">
+    <div class="wrap"><TheLine /></div>
+  </section>
+  <section class="list">
     <div class="wrap">
       <ul class="posts">
         {posts.map((p) => (
           <li>
             <a href={`/blog/${p.id}/`}>
-              <time class="label" datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time>
+              <div class="meta">
+                <time class="label" datetime={p.data.date.toISOString()}>{fmt(p.data.date)}</time>
+                {typeof p.data.line === 'number' && <TheLine position={p.data.line} mini />}
+              </div>
               <div>
                 <h2>{p.data.title}</h2>
                 <p class="muted">{p.data.description}</p>
@@ -26,11 +33,14 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month:
   </section>
 </Base>
 <style>
+  .line-wrap { padding: clamp(48px, 7vw, 88px) 0 clamp(40px, 6vw, 72px); }
+  .list { padding-bottom: var(--section); }
   .posts { list-style: none; margin: 0; padding: 0; }
   .posts li { border-top: 1px solid var(--rule); }
   .posts li:last-child { border-bottom: 1px solid var(--rule); }
-  .posts a { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 32px 0; text-decoration: none; }
+  .posts a { display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 32px 0; text-decoration: none; }
   .posts a:hover h2 { opacity: .6; }
+  .meta { display: grid; gap: 16px; align-content: start; }
   h2 { font-size: clamp(22px, 2.4vw, 30px); }
   .muted { margin-top: 10px; max-width: 60ch; }
   @media (max-width: 640px) { .posts a { grid-template-columns: 1fr; gap: 12px; } }

@@ -27,7 +27,8 @@ Most items are one value in `src/site.config.ts` or one file dropped in `public/
 - [ ] **Home page revenue graph.** PNG or SVG, 16:9, in `public/media/`. Set `resultsChart` in `src/site.config.ts`.
 - [ ] **Case study page chart** (only if you relink the case study page). Set `chart:` in the case study file.
 - [ ] **Home page testimonial** (Results section of `src/pages/index.astro`, search for "Placeholder testimonial").
-- [ ] **Blog posts.** Add Markdown files to `src/content/blog/` and delete `sample-post.md`. To hide the blog until you have posts, set `showBlog: false`.
+- [ ] **Blog posts.** See `BLOG.md`. Delete `sample-post.md` once the first real post is up. To hide the blog until then, set `showBlog: false`.
+- [ ] **LinkedIn banner.** Upload `public/brand/linkedin-banner.png` to your LinkedIn profile.
 - [ ] **Copy review.** Read every page once. The new lines I wrote (marked in the review notes) are drafts.
 
 ## Legal
