@@ -37,3 +37,4 @@ Most items are one value in `src/site.config.ts` or one file dropped in `public/
 ## Final check before pointing the domain
 - [ ] No text in [square brackets] remains anywhere on the site.
 - [ ] Booking a test call from the live site works end to end.
+- [ ] After the domain is live: add the site to Google Search Console and submit `https://predictabilitypartners.com/sitemap-index.xml`.
