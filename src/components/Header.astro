@@ -2,7 +2,6 @@
 import { site } from '../site.config';
 const path = Astro.url.pathname;
 const nav = [
-  { href: '/case-studies/', label: 'Case Studies' },
   ...(site.showBlog ? [{ href: '/blog/', label: 'Blog' }] : []),
 ];
 ---

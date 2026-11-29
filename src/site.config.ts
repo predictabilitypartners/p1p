@@ -13,11 +13,11 @@ export const site = {
   // Contact
   email: 'hello@predictabilitypartners.com', // TODO: confirm the address you want public
   linkedin: '', // TODO: your LinkedIn profile URL. Hidden while empty.
-  governingState: '[State]', // TODO: state where the LLC is registered (used in Terms)
+  governingState: 'South Dakota', // used in Terms of Use
 
   // Booking (Cal.com inline embed)
   cal: {
-    link: 'predictabilitypartners/strategy-call', // TODO: must match your Cal.com event URL
+    link: 'predictabilitypartners/sws', // cal.com/<this>
     theme: 'light' as 'light' | 'dark',
   },
 
@@ -30,19 +30,22 @@ export const site = {
     mode: 'loop' as 'loop' | 'player' | 'embed',
     src: '', // e.g. '/media/product-loop.mp4'
     poster: '', // e.g. '/media/product-poster.jpg'
-    caption: 'The model in action. Demo data.',
+    caption: '', // optional line under the video
   },
 
   // Founder
   founder: {
     name: 'Sebastian Mancuso',
-    title: 'Founder, Predictability Partners',
+    title: 'Principal, Predictability Partners',
     headshot: '', // e.g. '/media/headshot.jpg'. Placeholder shows while empty.
     bio: [
-      '[Placeholder: two or three sentences on your background. Where you have worked, what you have built, and the kind of results you have been accountable for.]',
-      '[Placeholder: one sentence on why you started Predictability Partners.]',
+      'I like strategy, systems, and solving problems. That’s taken me through management consulting, agencies (both owning one and working in-house), and ghostwriting copy, most of it from the same old laptop across 20 countries.',
+      'I started Predictability Partners to help leaders get out of the “more” trap: slow down, simplify, find the right lever, and pull it to move the world.',
     ],
   },
+
+  // Results section: client-provided revenue graph (16:9 image). Placeholder while empty.
+  resultsChart: '', // e.g. '/media/case-study-revenue.png'
 
   // Navigation toggles
   showBlog: true,

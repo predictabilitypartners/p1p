@@ -1,0 +1,62 @@
+---
+const steps = [
+  { code: 'P0', name: 'Proof', line: 'Know exactly what you earn for every dollar you invest.' },
+  { code: 'P1', name: 'Predictability', line: 'Know that investing $X reliably returns $Y.' },
+  { code: 'P2', name: 'Profitability', line: 'Know that every dollar you invest earns a profit.' },
+  { code: 'P3', name: 'Performance', line: 'Know you can hit your growth goal, on your terms.' },
+];
+---
+<div class="pc">
+  <svg class="curve" viewBox="-40 0 1240 520" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Revenue curve rising across the four steps, P0 to P3, accelerating over time">
+    <line class="axis" x1="0" y1="0" x2="0" y2="430" />
+    <line class="axis" x1="0" y1="430" x2="1200" y2="430" />
+    <text class="ax" transform="translate(-22 110) rotate(-90)" text-anchor="middle">REVENUE</text>
+    <text class="ax" x="1200" y="470" text-anchor="end">TIME →</text>
+    <path class="line" d="M0,430.0 L10,429.4 L20,428.7 L30,428.0 L40,427.3 L50,426.6 L60,425.9 L70,425.1 L80,424.4 L90,423.6 L100,422.8 L110,422.0 L120,421.1 L130,420.3 L140,419.4 L150,418.5 L160,417.6 L170,416.6 L180,415.7 L190,414.7 L200,413.7 L210,412.7 L220,411.6 L230,410.6 L240,409.5 L250,408.3 L260,407.2 L270,406.0 L280,404.8 L290,403.6 L300,402.3 L310,401.0 L320,399.7 L330,398.3 L340,396.9 L350,395.5 L360,394.1 L370,392.6 L380,391.1 L390,389.5 L400,387.9 L410,386.3 L420,384.7 L430,383.0 L440,381.2 L450,379.4 L460,377.6 L470,375.8 L480,373.8 L490,371.9 L500,369.9 L510,367.9 L520,365.8 L530,363.6 L540,361.4 L550,359.2 L560,356.9 L570,354.6 L580,352.2 L590,349.7 L600,347.2 L610,344.6 L620,342.0 L630,339.3 L640,336.6 L650,333.8 L660,330.9 L670,327.9 L680,324.9 L690,321.8 L700,318.7 L710,315.5 L720,312.1 L730,308.8 L740,305.3 L750,301.8 L760,298.1 L770,294.4 L780,290.7 L790,286.8 L800,282.8 L810,278.7 L820,274.6 L830,270.3 L840,266.0 L850,261.5 L860,257.0 L870,252.3 L880,247.6 L890,242.7 L900,237.7 L910,232.6 L920,227.4 L930,222.0 L940,216.6 L950,211.0 L960,205.2 L970,199.4 L980,193.4 L990,187.3 L1000,181.0 L1010,174.6 L1020,168.0 L1030,161.3 L1040,154.4 L1050,147.4 L1060,140.2 L1070,132.8 L1080,125.3 L1090,117.6 L1100,109.7 L1110,101.6 L1120,93.3 L1130,84.9 L1140,76.2 L1150,67.4 L1160,58.3 L1170,49.1 L1180,39.6 L1190,29.9 L1200,20.0" />
+    <line class="drop" x1="60" y1="434.9" x2="60" y2="520" />
+    <circle cx="60" cy="425.9" r="8" />
+    <text class="pl" x="46" y="403.9" text-anchor="middle">P0</text>
+    <line class="drop" x1="345" y1="405.2" x2="345" y2="520" />
+    <circle cx="345" cy="396.2" r="8" />
+    <text class="pl" x="331" y="374.2" text-anchor="middle">P1</text>
+    <line class="drop" x1="630" y1="348.3" x2="630" y2="520" />
+    <circle cx="630" cy="339.3" r="8" />
+    <text class="pl" x="616" y="317.3" text-anchor="middle">P2</text>
+    <line class="drop" x1="915" y1="239.0" x2="915" y2="520" />
+    <circle cx="915" cy="230.0" r="8" />
+    <text class="pl" x="901" y="208.0" text-anchor="middle">P3</text>
+  </svg>
+  <ol class="cols">
+    {steps.map((s) => (
+      <li>
+        <p class="code">{s.code}</p>
+        <h3>{s.name}</h3>
+        <p class="line-txt">{s.line}</p>
+      </li>
+    ))}
+  </ol>
+</div>
+
+<style>
+  .curve { width: 100%; height: auto; overflow: visible; }
+  .axis { stroke: var(--night-ink-2); stroke-width: 1.2; opacity: .7; }
+  .line { fill: none; stroke: var(--night-ink); stroke-width: 3; stroke-linejoin: round; }
+  circle { fill: var(--night); stroke: var(--night-ink); stroke-width: 3; }
+  .drop { stroke: var(--night-ink-2); stroke-width: 1.2; stroke-dasharray: 3 5; opacity: .7; }
+  text { font-family: var(--font); fill: var(--night-ink-2); }
+  .ax { font-size: 15px; letter-spacing: .18em; }
+  .pl { font-size: 17px; letter-spacing: .12em; fill: var(--night-ink); }
+  .cols { list-style: none; margin: 0; padding: 0 0 0 calc(100% * 100 / 1240); display: grid; grid-template-columns: repeat(4, 1fr); }
+  .cols li { border-top: 1px solid var(--night-rule); padding: 26px 24px 0 0; margin-right: 24px; }
+  .code { font-size: 13px; letter-spacing: .14em; color: var(--night-ink-2); }
+  h3 { margin-top: 12px; }
+  .line-txt { margin-top: 12px; color: var(--night-ink-2); font-size: 16px; }
+  @media (max-width: 860px) {
+    .pl, .ax { display: none; }
+    .drop { display: none; }
+    .cols { padding-left: 0; grid-template-columns: 1fr 1fr; row-gap: 40px; margin-top: 32px; }
+  }
+  @media (max-width: 520px) {
+    .cols { grid-template-columns: 1fr; row-gap: 32px; }
+  }
+</style>
