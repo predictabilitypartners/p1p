@@ -24,12 +24,11 @@ Founders and C-suite of B2C businesses, $500K to $5M revenue, ages 30 to 50, mos
 
 ## Sitemap
 - Home
-- Case Studies: index + one page per study
 - Blog: index + posts
 - Legal: Privacy Policy, Terms of Use, Disclaimer (short and essential; lawyer review recommended)
 - No cookie banner: Cloudflare Web Analytics is cookieless.
 
-Nav: Case Studies | Blog | Book a Call (button)
+Nav: Blog | Book a Call (button)
 Footer: (c) 2026 Predictability Partners, LLC + legal links
 
 ## Home page flow

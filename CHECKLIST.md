@@ -23,9 +23,7 @@ Most items are one value in `src/site.config.ts` or one file dropped in `public/
 
 ## Words
 - [x] **Bio** (`founder.bio` in `src/site.config.ts`).
-- [ ] **Case study page, optional** (`src/content/case-studies/series-a-growth.md`). Not linked from the site right now. Client name or "anonymized", confirmed numbers, the three body sections, and the client's quote. Remove the bracketed placeholders.
 - [ ] **Home page revenue graph.** PNG or SVG, 16:9, in `public/media/`. Set `resultsChart` in `src/site.config.ts`.
-- [ ] **Case study page chart** (only if you relink the case study page). Set `chart:` in the case study file.
 - [ ] **Home page testimonial** (Results section of `src/pages/index.astro`, search for "Placeholder testimonial").
 - [ ] **Blog posts.** See `BLOG.md`. Delete `sample-post.md` once the first real post is up. To hide the blog until then, set `showBlog: false`.
 - [ ] **LinkedIn banner.** Upload `public/brand/linkedin-banner.png` to your LinkedIn profile.
