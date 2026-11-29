@@ -1,6 +1,6 @@
 # predictabilitypartners.com
 
-Static site built with [Astro](https://astro.build), deployed on Cloudflare Pages.
+Static site built with [Astro](https://astro.build), deployed on Cloudflare Workers (static assets). Pushes to `main` deploy automatically.
 
 - `BRIEF.md`: decisions and positioning
 - `CHECKLIST.md`: what to supply before launch, and where it goes
