@@ -1,0 +1,49 @@
+---
+import { site } from '../site.config';
+const year = new Date().getFullYear();
+---
+<footer class="ftr dark">
+  <div class="wrap">
+    <div class="top">
+      <img src="/brand/wordmark-white.svg" alt={site.name} width="208" height="60" class="wm" />
+      <div class="cols">
+        <div>
+          <p class="label">Site</p>
+          <ul>
+            <li><a href="/case-studies/">Case Studies</a></li>
+            {site.showBlog && <li><a href="/blog/">Blog</a></li>}
+            <li><a href="/#book">Book a Call</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label">Contact</p>
+          <ul>
+            <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+            {site.linkedin && <li><a href={site.linkedin} rel="noopener">LinkedIn</a></li>}
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="bottom">
+      <p>© {year} {site.legalName}</p>
+      <ul class="legal">
+        <li><a href="/privacy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Use</a></li>
+        <li><a href="/disclaimer/">Disclaimer</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .ftr { padding: 72px 0 32px; }
+  .top { display: flex; justify-content: space-between; gap: 48px; flex-wrap: wrap; padding-bottom: 56px; border-bottom: 1px solid var(--night-rule); }
+  .wm { height: 60px; width: auto; }
+  .cols { display: flex; gap: 72px; flex-wrap: wrap; }
+  ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
+  a { text-decoration: none; color: var(--night-ink); font-size: 15px; }
+  a:hover { opacity: .6; }
+  .bottom { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 24px; font-size: 13px; color: var(--night-ink-2); }
+  .legal { display: flex; gap: 24px; margin: 0; flex-wrap: wrap; }
+  .legal a { font-size: 13px; color: var(--night-ink-2); }
+</style>

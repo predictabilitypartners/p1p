@@ -1,0 +1,23 @@
+---
+import Legal from '../layouts/Legal.astro';
+import { site } from '../site.config';
+---
+<Legal title="Privacy Policy" updated="November 29, 2026">
+  <p>This policy explains what information {site.legalName} (“we”) collects through predictabilitypartners.com and how we use it. <em>[Draft. Have a lawyer review before launch.]</em></p>
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>Booking details.</strong> When you book a call, Cal.com collects your name, email, and any notes you add, and shares them with us.</li>
+    <li><strong>Emails you send us.</strong> If you contact us, we keep your message and address.</li>
+    <li><strong>Anonymous usage data.</strong> We use Cloudflare Web Analytics to count visits. It does not use cookies or track you across sites.</li>
+  </ul>
+  <h2>How we use it</h2>
+  <p>To schedule and hold calls, reply to you, and understand how the site is used. We do not sell your information.</p>
+  <h2>Who else processes it</h2>
+  <p>Cal.com (scheduling) and Cloudflare (hosting and analytics). Each handles data under its own privacy policy.</p>
+  <h2>Cookies</h2>
+  <p>This site does not set tracking cookies. The booking calendar may set cookies needed for it to work.</p>
+  <h2>Your choices</h2>
+  <p>You can ask us to see, correct, or delete the information we hold about you by emailing <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
+  <h2>Changes</h2>
+  <p>If we change this policy, we’ll update the date above.</p>
+</Legal>

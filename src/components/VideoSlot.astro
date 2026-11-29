@@ -1,0 +1,27 @@
+---
+import { site } from '../site.config';
+const v = site.productVideo;
+---
+<figure class="vs">
+  <div class="frame">
+    {!v.src && <div class="ph fill">Product video<br />16:9 · drop file in /public/media</div>}
+    {v.src && v.mode === 'loop' && (
+      <video src={v.src} poster={v.poster || undefined} autoplay muted loop playsinline preload="metadata" aria-label={v.caption}></video>
+    )}
+    {v.src && v.mode === 'player' && (
+      <video src={v.src} poster={v.poster || undefined} controls playsinline preload="metadata"></video>
+    )}
+    {v.src && v.mode === 'embed' && (
+      <iframe src={v.src} title={v.caption} loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+    )}
+  </div>
+  {v.caption && <figcaption class="label">{v.caption}</figcaption>}
+</figure>
+
+<style>
+  .frame { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
+  .frame > * { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+  .fill { line-height: 1.8; }
+  figure { margin: 0; }
+  figcaption { margin-top: 14px; }
+</style>
