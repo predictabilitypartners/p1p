@@ -12,7 +12,7 @@ export const site = {
 
   // Contact
   email: 'inquiries@predictabilitypartners.com',
-  linkedin: '', // TODO: your LinkedIn profile URL. The footer icon does nothing until this is set.
+  linkedin: 'https://www.linkedin.com/in/sebastianmancuso',
   governingState: 'South Dakota', // used in Terms of Use
 
   // Booking (Cal.com inline embed)
