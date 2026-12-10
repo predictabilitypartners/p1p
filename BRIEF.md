@@ -34,19 +34,16 @@ Footer: (c) 2026 Predictability Partners, LLC + legal links
 ## Home page flow
 1. Hero: headline, subhead, Book a Call button
 2. Product: me + software + client numbers moving. Built around one video slot.
-   - Launch: silent autoplay loop of clicking through the software (demo data). Not recorded yet.
-   - Later: 2 to 3 minute client strategy session clip with sound, click to play. Swap without redesign.
+   - Now: 84-second intro with Sebastian on camera over the demo dashboard, click to play with sound. Replaces the About section.
+   - Later: client strategy session clip. Swap without redesign.
 3. Results: case study cards, outcome in the headline, link to full study
 4. Process: P0 Proof, P1 Predictability, P2 Profitability, P3 Performance
 5. Why Predictability Partners (4 points; headline + short paragraph, iterate)
-6. Founder section (placeholder; headshot to come)
-7. CTA: Cal.com embed
+6. CTA: Cal.com embed
 
 ## Placeholders at launch
 - Case study #1: 2.6M to 8.2M revenue in 18 months, supported an $11M Series A. Details and graphs pending client confirmation.
 - Testimonials: generic until finalized.
-- Headshot: none yet.
-- Product video: none yet.
 - Cal.com event: not created yet.
 
 ## Brand

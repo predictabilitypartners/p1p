@@ -2,14 +2,20 @@
 import { site } from '../site.config';
 const v = site.productVideo;
 ---
-<figure class="vs">
+<figure class="vs" style={`--ar:${v.aspect || "16 / 9"}`}>
   <div class="frame">
     {!v.src && <div class="ph fill">Product video<br />16:9 · drop file in /public/media</div>}
     {v.src && v.mode === 'loop' && (
       <video src={v.src} poster={v.poster || undefined} autoplay muted loop playsinline preload="metadata" aria-label={v.caption}></video>
     )}
     {v.src && v.mode === 'player' && (
-      <video src={v.src} poster={v.poster || undefined} controls playsinline preload="metadata"></video>
+      <video class="player" src={v.src} poster={v.poster || undefined} playsinline preload="metadata"></video>
+    )}
+    {v.src && v.mode === 'player' && (
+      <button class="play" type="button" aria-label="Play video">
+        <span class="ring"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor" /></svg></span>
+        <span class="txt">Play</span>
+      </button>
     )}
     {v.src && v.mode === 'embed' && (
       <iframe src={v.src} title={v.caption} loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
@@ -19,9 +25,32 @@ const v = site.productVideo;
 </figure>
 
 <style>
-  .frame { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
-  .frame > * { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+  .frame { position: relative; aspect-ratio: var(--ar); background: #000; overflow: hidden; }
+  .frame > * { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: contain; }
   .fill { line-height: 1.8; }
   figure { margin: 0; }
   figcaption { margin-top: 14px; }
+  .frame > .play {
+    inset: auto; left: 50%; top: 50%; width: auto; height: auto; transform: translate(-50%, -50%);
+    display: inline-flex; align-items: center; gap: 14px; padding: 10px 24px 10px 10px;
+    background: var(--paper); color: var(--ink); border-radius: 999px; cursor: pointer;
+    font: 500 16px/1 var(--font); box-shadow: 0 6px 30px rgba(0,0,0,.35); transition: transform .2s;
+  }
+  .frame > .play:hover { transform: translate(-50%, -50%) scale(1.04); }
+  .ring { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--ink); color: var(--paper); }
+  .ring svg { margin-left: 3px; }
+  .frame.playing > .play { display: none; }
 </style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.frame').forEach((frame) => {
+    const video = frame.querySelector<HTMLVideoElement>('video.player');
+    const btn = frame.querySelector<HTMLButtonElement>('.play');
+    if (!video || !btn) return;
+    btn.addEventListener('click', () => {
+      frame.classList.add('playing');
+      video.controls = true;
+      video.play();
+    });
+  });
+</script>

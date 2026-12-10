@@ -11,18 +11,14 @@ Most items are one value in `src/site.config.ts` or one file dropped in `public/
 - [ ] **Cloudflare Web Analytics.** Turn it on in the Cloudflare dashboard.
 
 ## Facts (src/site.config.ts)
-- [ ] `email`: the public contact address (currently `hello@predictabilitypartners.com`).
+- [x] `email`: inquiries@predictabilitypartners.com.
 - [ ] `linkedin`: your profile URL. The link stays hidden until this is filled.
 - [x] `governingState`: South Dakota.
 
 ## Media (drop in public/media/, then set the path in src/site.config.ts)
-- [ ] **Product loop video.** MP4 (H.264), 16:9, 1920x1080, 15 to 45 seconds, no audio, under ~15 MB. Set `productVideo.src` to `/media/your-file.mp4`, keep `mode: 'loop'`.
-- [ ] **Video poster frame** (optional). JPG of the first frame, 1920x1080. Set `productVideo.poster`.
-- [ ] **Later: client session clip.** Host on Cloudflare Stream, Vimeo or YouTube and set `mode: 'embed'` with the embed URL, or upload an MP4 and set `mode: 'player'`. Update `caption`.
-- [ ] **Headshot.** Portrait 4:5, at least 1200x1500. Displayed in black and white automatically. Set `founder.headshot`.
+- [x] **Product video**: `public/media/intro.mp4`, click to play with sound. To replace it, drop in a new file and update `productVideo` in `src/site.config.ts` (`aspect` is width / height).
 
 ## Words
-- [x] **Bio** (`founder.bio` in `src/site.config.ts`).
 - [ ] **Home page revenue graph.** PNG or SVG, 16:9, in `public/media/`. Set `resultsChart` in `src/site.config.ts`.
 - [ ] **Home page testimonial** (Results section of `src/pages/index.astro`, search for "Placeholder testimonial").
 - [ ] **Blog posts.** See `BLOG.md`. Delete `sample-post.md` once the first real post is up. To hide the blog until then, set `showBlog: false`.
