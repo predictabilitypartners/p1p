@@ -12,7 +12,7 @@ export const site = {
 
   // Contact
   email: 'inquiries@predictabilitypartners.com',
-  linkedin: 'https://www.linkedin.com/in/sebastianmancuso',
+  linkedin: 'https://www.linkedin.com/in/2sebastianmancuso',
   governingState: 'South Dakota', // used in Terms of Use
 
   // Booking (Cal.com inline embed)
