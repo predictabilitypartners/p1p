@@ -39,8 +39,7 @@ Footer: (c) 2026 Predictability Partners, LLC + legal links
 3. Results: case study cards, outcome in the headline, link to full study
 4. Process: P0 Proof, P1 Predictability, P2 Profitability, P3 Performance
 5. Why Predictability Partners (4 points; headline + short paragraph, iterate)
-6. About: Sebastian, Principal (headshot to come)
-7. CTA: Cal.com embed
+6. CTA: Cal.com embed, with one line naming Sebastian and linking LinkedIn (About section removed: the video does that job)
 
 ## Placeholders at launch
 - Case study #1: 2.6M to 8.2M revenue in 18 months, supported an $11M Series A. Details and graphs pending client confirmation.

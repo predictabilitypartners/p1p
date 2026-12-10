@@ -87,29 +87,16 @@ const why = [
   </section>
 
 
-  <!-- ABOUT -->
-  <section class="section" id="about">
-    <div class="wrap founder">
-      <div class="shot">
-        {site.founder.headshot
-          ? <img src={site.founder.headshot} alt={site.founder.name} loading="lazy" />
-          : <div class="ph">Headshot<br />4:5 portrait</div>}
-      </div>
-      <div class="bio">
-        <h2>{site.founder.name}</h2>
-        <p class="role">{site.founder.title}</p>
-        {site.founder.bio.map((b) => <p class="muted">{b}</p>)}
-        {site.linkedin && <a class="link" href={site.linkedin} rel="noopener">LinkedIn</a>}
-      </div>
-    </div>
-  </section>
-
   <!-- BOOK -->
   <section class="section dark" id="book">
     <div class="wrap">
       <div class="section-head">
         <h2>Book a 20-minute strategy call.</h2>
         <p class="lede">I’ll ask where your business is and where you want it to go, and point to the number that gets you there fastest.</p>
+        <p class="who">
+          You’ll speak with me directly: {site.founder.name}, Principal.
+          {site.linkedin && <a class="link" href={site.linkedin} target="_blank" rel="noopener">LinkedIn</a>}
+        </p>
       </div>
       <CalEmbed />
     </div>
@@ -137,10 +124,7 @@ const why = [
   @media (max-width: 760px) { .why { grid-template-columns: 1fr; } }
 
 
-  /* About */
-  .founder { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
-  .shot > * { aspect-ratio: 4 / 5; width: 100%; object-fit: cover; filter: grayscale(1); }
-  .bio { display: grid; gap: 18px; justify-items: start; }
-  .role { color: var(--ink-3); margin-top: -6px; }
-  @media (max-width: 760px) { .founder { grid-template-columns: 1fr; } .shot { max-width: 360px; } }
+  /* Book */
+  .who { font-size: 15px; color: var(--night-ink-2); }
+  .who .link { color: var(--night-ink); margin-left: 6px; }
 </style>
