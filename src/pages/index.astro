@@ -87,6 +87,23 @@ const why = [
   </section>
 
 
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap founder">
+      <div class="shot">
+        {site.founder.headshot
+          ? <img src={site.founder.headshot} alt={site.founder.name} loading="lazy" />
+          : <div class="ph">Headshot<br />4:5 portrait</div>}
+      </div>
+      <div class="bio">
+        <h2>{site.founder.name}</h2>
+        <p class="role">{site.founder.title}</p>
+        {site.founder.bio.map((b) => <p class="muted">{b}</p>)}
+        {site.linkedin && <a class="link" href={site.linkedin} rel="noopener">LinkedIn</a>}
+      </div>
+    </div>
+  </section>
+
   <!-- BOOK -->
   <section class="section dark" id="book">
     <div class="wrap">
@@ -119,4 +136,11 @@ const why = [
   .n { font-size: 13px; letter-spacing: .14em; color: var(--ink-3); }
   @media (max-width: 760px) { .why { grid-template-columns: 1fr; } }
 
+
+  /* About */
+  .founder { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: center; }
+  .shot > * { aspect-ratio: 4 / 5; width: 100%; object-fit: cover; filter: grayscale(1); }
+  .bio { display: grid; gap: 18px; justify-items: start; }
+  .role { color: var(--ink-3); margin-top: -6px; }
+  @media (max-width: 760px) { .founder { grid-template-columns: 1fr; } .shot { max-width: 360px; } }
 </style>

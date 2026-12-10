@@ -16,6 +16,7 @@ Most items are one value in `src/site.config.ts` or one file dropped in `public/
 - [x] `governingState`: South Dakota.
 
 ## Media (drop in public/media/, then set the path in src/site.config.ts)
+- [ ] **Headshot.** Portrait 4:5, at least 1200x1500. Shown in black and white automatically. Set `founder.headshot`.
 - [x] **Product video**: `public/media/intro.mp4`, click to play with sound. To replace it, drop in a new file and update `productVideo` in `src/site.config.ts` (`aspect` is width / height).
 
 ## Words
