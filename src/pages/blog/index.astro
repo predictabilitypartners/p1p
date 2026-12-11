@@ -7,10 +7,9 @@ const posts = (await getCollection('blog', (e) => !e.data.draft)).sort((a, b) =>
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 <Base title="Moving the Line" description="Every growth decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?">
-  <PageHead compact title="Moving the Line" lede="Every growth decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?" note="Every word written by a human (no AI)." />
-  <section class="line-wrap">
-    <div class="wrap"><TheLine /></div>
-  </section>
+  <PageHead compact title="Moving the Line" lede="I guide you through your next level of growth, from customer economics to exit value, so you can run your business predictably and profitably." note="*Written by Sebastian Mancuso, never by AI.">
+    <div class="hero-line"><TheLine /></div>
+  </PageHead>
   <section class="list">
     <div class="wrap">
       <ul class="posts">
@@ -33,10 +32,12 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month:
   </section>
 </Base>
 <style>
-  .line-wrap { padding: clamp(48px, 7vw, 88px) 0 clamp(40px, 6vw, 72px); }
+  .hero-line { margin-top: clamp(32px, 4vw, 48px); }
+  .list { padding-top: clamp(24px, 3vw, 40px); }
   .list { padding-bottom: var(--section); }
   .posts { list-style: none; margin: 0; padding: 0; }
   .posts li { border-top: 1px solid var(--rule); }
+  .posts li:first-child { border-top: 0; }
   .posts li:last-child { border-bottom: 1px solid var(--rule); }
   .posts a { display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 32px 0; text-decoration: none; }
   .posts a:hover h2 { opacity: .6; }
