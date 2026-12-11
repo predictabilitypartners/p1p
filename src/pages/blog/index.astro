@@ -7,7 +7,7 @@ const posts = (await getCollection('blog', (e) => !e.data.draft)).sort((a, b) =>
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
 <Base title="Moving the Line" description="Every growth decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?">
-  <PageHead title="Moving the Line" lede="Every growth decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?" />
+  <PageHead compact title="Moving the Line" lede="Every growth decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?" note="Every word written by a human (no AI)." />
   <section class="line-wrap">
     <div class="wrap"><TheLine /></div>
   </section>
