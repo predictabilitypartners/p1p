@@ -4,17 +4,17 @@ Native post. Link to the full post (email lead magnet) in the first comment.
 
 ---
 
-One client had a MER of 3.22. Breakeven was 1.43.
+Picture a brand with a MER of 3.0. Its breakeven MER is 2.0.
 
-By the usual scoreboard, they were crushing it.
+By the usual scoreboard, it's crushing it.
 
-Then we looked at profit per customer.
+Now look at profit per customer.
 
-Their new customers were generating about $1 of contribution in the first 30 days after paying for their own acquisition. A GEM of 1.03. Barely breaking even.
+Its new customers generate about $1 of contribution in their first 30 days, after paying for their own acquisition. A GEM of 1.02. Barely breaking even.
 
-Both numbers were true.
+Both numbers are true.
 
-MER is a period number. It counts all revenue this month, including every customer you acquired last year who is still ordering. That back book was making the profit. New customer acquisition was just treading water.
+MER is a period number. It counts all revenue this month, including every customer acquired last year who is still ordering. That back book makes the profit. New customer acquisition is just treading water.
 
 The danger: you see a great MER, decide acquisition is working, and turn up spend. Every extra dollar buys customers who cost more and are worth less than the ones before them. Their losses hide inside an average that still looks fine.
 
@@ -26,4 +26,4 @@ Get it wrong and every number to the right is wrong too.
 
 PPC = cLTV − CAC. Measured by cohort. On contribution margin, not gross margin. Over a time window you choose on purpose.
 
-I wrote up how to build it from your own data this week, with the math. Link in the comments.
+I wrote up how to build it from your own data, with the math. Link in the comments.

@@ -39,7 +39,7 @@ The same customers can show three different PPCs depending on three choices.
 | 120 days | 1.1 | $44 | −$1 | 0.98 |
 | 365 days | 1.5 | $60 | +$15 | 1.33 |
 
-<!-- FLAG: illustrative numbers, not a client. Say so in the post or swap in real (anonymized) cohort data. -->
+<!-- FLAG: illustrative numbers. Decide whether to say so in the text. -->
 
 Same cohort. A loser at 120 days, a winner at 365. The right window is the one that matches how long you can afford to wait for your cash back. That is its own post on payback.
 
@@ -57,9 +57,9 @@ One customer buys once. Another buys ten times. A single customer is noise. So m
 
 ### Cohort view vs period view
 
-One client had a 30-day PPC of about $1, a GEM of 1.03. New customers were barely paying for themselves. Yet their MER was 3.22 against a breakeven MER of 1.43. The business was clearly profitable.
+Stay with the same brand. In the first 30 days its new customers buy 1.15 times, so they return $46 of contribution on a $45 CAC. PPC is $1. GEM is 1.02. New customers are barely paying for themselves.
 
-<!-- FLAG: client numbers. Confirm the figures and that the client is OK being described this way, even anonymized. Breakeven MER of 1.43 implies a ~70% margin (1 ÷ 0.70); confirm which margin that is (CM1 or CM2). -->
+Now look at its MER. Say it is 3.0. With a 50% margin, breakeven MER is 2.0 (1 ÷ 0.50). By that number the business is clearly profitable.
 
 Both numbers are true. They measure different things. MER is a period number: all revenue this month divided by all spend this month. Most of that revenue came from customers acquired in earlier months who kept ordering. That is the back book. New customers covered their own cost. The back book made the profit.
 
