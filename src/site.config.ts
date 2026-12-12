@@ -30,7 +30,7 @@ export const site = {
     mode: 'player' as 'loop' | 'player' | 'embed',
     src: '/media/intro.mp4',
     poster: '/media/intro-poster.jpg', // frame shown before play
-    aspect: '990 / 722', // width / height of the video, so nothing is cropped
+    aspect: '980 / 650', // width / height of the video, so nothing is cropped
     caption: '', // optional line under the video
   },
 
