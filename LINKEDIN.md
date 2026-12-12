@@ -56,7 +56,7 @@ Send me the final URL and I'll wire up the website footer and About link (`src/s
 > • You work with me directly. No account managers, no handoffs.
 > • I speak marketing, finance, and data, and connect them into decisions you can act on.
 >
-> Recent result: a B2C brand grew from $2.6M to $8.2M in 18 months, then raised an $11M Series A.
+> Recent result: a B2C brand grew from $2.6M to $8.2M in 18 months and raised an $11M Series A.
 >
 > Before this: management consulting, agencies, and ghostwriting copy, most of it from the same old laptop across 20+ countries.
 >
