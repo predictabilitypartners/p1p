@@ -60,3 +60,9 @@ Footer: (c) 2026 Predictability Partners, LLC + legal links
 ## Working agreement
 - Copy supplied by Sebastian; Claude QAs for clarity and simplicity.
 - Build section by section, review each before moving on.
+
+## Pricing (decided 2026-12-12)
+- $2,500/month retainer plus 10% of net-new profitable revenue. One number, nothing to negotiate down.
+- Open, to settle before the first contract:
+  - Baseline: same month last year. Trend-adjusted (× pre-engagement growth rate) so fees only count growth beyond the client's existing trajectory?
+  - Trigger for "profitable": MER Δ > 0 (current MER above breakeven MER) in that month?

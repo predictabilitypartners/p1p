@@ -62,7 +62,7 @@ Send me the final URL and I'll wire up the website footer and About link (`src/s
 >
 > If you're a founder who wants to know exactly what's happening with your money, book a 20-minute call: predictabilitypartners.com
 
-Note: the pricing line leaves the dollar amount out on purpose. Keep it on the website; on LinkedIn it can filter people out before they've talked to you. Add "$2,500/month retainer plus 5–10%" back if you'd rather be fully upfront.
+Note: the pricing line leaves the dollar amount out on purpose. Keep it on the website; on LinkedIn it can filter people out before they've talked to you. Add "$2,500/month retainer plus 10%" back if you'd rather be fully upfront.
 
 ### 8. Experience: current role
 - Title: Fractional Chief Revenue Officer (CRO)
