@@ -22,7 +22,7 @@ Most items are one value in `src/site.config.ts` or one file dropped in `public/
 ## Words
 - [ ] **Home page revenue graph.** PNG or SVG, 16:9, in `public/media/`. Set `resultsChart` in `src/site.config.ts`.
 - [ ] **Home page testimonial** (Results section of `src/pages/index.astro`, search for "Placeholder testimonial").
-- [ ] **Blog posts.** See `BLOG.md`. Delete `sample-post.md` once the first real post is up. To hide the blog until then, set `showBlog: false`.
+- [ ] **Blog posts.** See `BLOG.md`. `profit-per-customer.md` is a placeholder: replace its description and body with the real first post. To hide the blog until then, set `showBlog: false`.
 - [ ] **LinkedIn banner.** Upload `public/brand/linkedin-banner.png` to your LinkedIn profile.
 - [ ] **Copy review.** Read every page once. The new lines I wrote (marked in the review notes) are drafts.
 

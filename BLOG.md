@@ -1,4 +1,4 @@
-# Moving the Line: how to publish a post
+# P29: how to publish a post
 
 Each post takes one topic, places it on The Line, and answers: how does it move the line?
 
@@ -11,18 +11,22 @@ Each post takes one topic, places it on The Line, and answers: how does it move 
 4. Publish on the site first, then LinkedIn (native post, link in the first comment).
 
 ## File format
-File name becomes the URL: `src/content/blog/last-non-direct-click.md` → `/blog/last-non-direct-click/`
+File name becomes the URL: `src/content/blog/profit-per-customer.md` → `/blog/profit-per-customer/`
 
 ```md
 ---
-title: "Last Non-Direct Click: How Attribution Moves the Line"
+title: "Profit Per Customer"
 description: "One sentence. Shows in search results and link previews."
-date: 2026-12-04
-line: 0.3
+date: 2026-12-12
+line: 0.4
 ---
 
 Post body in Markdown.
 ```
+
+## Title format
+Every post displays as **P29 · [line] · [Topic]**, for example `P29 · 0.4 · Profit Per Customer`.
+Write only the topic in `title`; the site adds `P29` and the line position (from `line`, one decimal) everywhere: the post page, the blog list, browser tabs and RSS.
 
 ## Placing the red dot (`line`)
 A number from 0 to 4. Decimals place the dot between points.

@@ -150,4 +150,4 @@ Fractional CRO, Revenue Strategy, Customer Lifetime Value, Unit Economics, Profi
 ## After it's live
 1. Send me the profile URL (and company page URL). I'll add them to the site.
 2. Return the favor: link the site from the profile's Contact info and Featured section.
-3. Moving the Line posts double as LinkedIn posts. Each one already has a matching banner.
+3. P29 posts double as LinkedIn posts. Each one already has a matching banner.

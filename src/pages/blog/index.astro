@@ -3,11 +3,12 @@ import Base from '../../layouts/Base.astro';
 import PageHead from '../../components/PageHead.astro';
 import TheLine from '../../components/TheLine.astro';
 import { getCollection } from 'astro:content';
+import { BLOG_NAME, postTitle } from '../../lib/post';
 const posts = (await getCollection('blog', (e) => !e.data.draft)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 ---
-<Base title="Moving the Line" description="Every growth decision lands somewhere on this line. Each post takes one topic and answers: how does it move the line?">
-  <PageHead compact title="Moving the Line" lede="I guide you through your next level of growth, from customer economics to exit value, so you can run your business predictably and profitably." note="Written by Sebastian Mancuso, never by AI.">
+<Base title={BLOG_NAME} description="I guide you through your next level of growth, from customer economics to exit value, so you can run your business predictably and profitably.">
+  <PageHead compact title={BLOG_NAME} lede="I guide you through your next level of growth, from customer economics to exit value, so you can run your business predictably and profitably." note="Written by Sebastian Mancuso, never by AI.">
     <div class="hero-line"><TheLine /></div>
   </PageHead>
   <section class="list">
@@ -21,7 +22,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month:
                 {typeof p.data.line === 'number' && <TheLine position={p.data.line} mini />}
               </div>
               <div>
-                <h2>{p.data.title}</h2>
+                <h2>{postTitle(p.data)}</h2>
                 <p class="muted">{p.data.description}</p>
               </div>
             </a>
