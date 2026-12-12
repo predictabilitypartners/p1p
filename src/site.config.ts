@@ -48,7 +48,7 @@ export const site = {
   // Results section: client testimonial (quote beside a click-to-play video)
   testimonial: {
     quote:
-      'When it comes to analyzing data, solving complex problems, and zooming out to the 30,000-foot view on a specific business problem, Sebastian has been our guy. He’s changed our company.',
+      'I hired Sebastian to completely revolutionize the way we look at strategy. When it comes to solving complex problems that require systems, he’s been our guy. He’s changed our company.',
     name: 'Ross McDaniel',
     title: 'Founder, Fencepost',
     video: {

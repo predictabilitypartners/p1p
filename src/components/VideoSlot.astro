@@ -4,7 +4,7 @@ import { site } from '../site.config';
 interface Props { video?: { mode: 'loop' | 'player' | 'embed'; src: string; poster?: string; aspect?: string; caption?: string } }
 const v = Astro.props.video ?? site.productVideo;
 ---
-<figure class="vs" style={`--ar:${v.aspect || "16 / 9"}`}>
+<figure class:list={["vs", { tall: (() => { const [w, h] = (v.aspect || "16 / 9").split("/").map(Number); return h > w; })() }]} style={`--ar:${v.aspect || "16 / 9"}`}>
   <div class="frame">
     {!v.src && <div class="ph fill">Product video<br />16:9 · drop file in /public/media</div>}
     {v.src && v.mode === 'loop' && (
@@ -42,6 +42,7 @@ const v = Astro.props.video ?? site.productVideo;
   .ring { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--ink); color: var(--paper); }
   .ring svg { margin-left: 3px; }
   .frame.playing > .play { display: none; }
+  .tall .frame > .play { top: 80%; } /* portrait video: keep the button off the face */
 </style>
 
 <script>
