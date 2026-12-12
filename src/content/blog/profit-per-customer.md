@@ -93,8 +93,7 @@ The chain looks like this: Cohorts' PPC → VIPs → Growth Fund
 1. Each cohort's PPC decides whether growth fills the tub or drains it.
 2. The cohorts that keep buying become your VIPs. You already paid to meet them, so every reorder is nearly pure margin.
 3. VIPs keep the water flowing, and that water becomes your Growth Fund, which you invest in the next profitable cohort.
-
-- The tap gets bigger, but the drain stays the same size. Profit outruns revenue.
+4. The tap gets bigger, but the drain stays the same size. Profit outruns revenue.
 
 And this is how we finally get out of the "too big" and "too small" trap…
 
