@@ -110,6 +110,10 @@ p { margin: 0; }
 .prose li + li { margin-top: .4em; }
 .prose blockquote { margin: 1.6em 0; padding-left: 20px; border-left: 2px solid var(--ink); font-size: 1.15em; }
 .prose a { text-underline-offset: 3px; }
+.prose img { width: 100%; height: auto; margin: 1.6em 0; }
+.prose figure { margin: 1.6em 0; }
+.prose figure img { margin: 0; }
+.prose figcaption { margin-top: .6em; font-size: 14px; color: var(--ink-2, #666); }
 
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 16px; top: 16px; z-index: 100; background: var(--ink); color: var(--paper); padding: 10px 14px; }
