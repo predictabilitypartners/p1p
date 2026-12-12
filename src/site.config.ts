@@ -50,7 +50,7 @@ export const site = {
     quote:
       'I hired Sebastian to completely revolutionize the way we look at strategy. When it comes to solving complex problems that require systems, he’s been our guy. He’s changed our company.',
     name: 'Ross McDaniel',
-    title: 'Founder, Fencepost',
+    title: 'Founder and CEO, Fencepost',
     video: {
       mode: 'player' as const,
       src: '/media/testimonial-ross.mp4',
