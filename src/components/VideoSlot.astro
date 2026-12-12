@@ -1,6 +1,8 @@
 ---
 import { site } from '../site.config';
-const v = site.productVideo;
+// Defaults to the home page product video; pass `video` to reuse the player elsewhere.
+interface Props { video?: { mode: 'loop' | 'player' | 'embed'; src: string; poster?: string; aspect?: string; caption?: string } }
+const v = Astro.props.video ?? site.productVideo;
 ---
 <figure class="vs" style={`--ar:${v.aspect || "16 / 9"}`}>
   <div class="frame">

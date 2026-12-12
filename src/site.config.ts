@@ -45,6 +45,20 @@ export const site = {
     ],
   },
 
+  // Results section: client testimonial (quote beside a click-to-play video)
+  testimonial: {
+    quote:
+      'When it comes to analyzing data, solving complex problems, and zooming out to the 30,000-foot view on a specific business problem, Sebastian has been our guy. He’s changed our company.',
+    name: 'Ross McDaniel',
+    title: 'Founder, Fencepost',
+    video: {
+      mode: 'player' as const,
+      src: '/media/testimonial-ross.mp4',
+      poster: '/media/testimonial-ross-poster.jpg',
+      aspect: '9 / 16',
+    },
+  },
+
   // Results section: client-provided revenue graph (16:9 image). Placeholder while empty.
   resultsChart: '', // e.g. '/media/case-study-revenue.png'
 
