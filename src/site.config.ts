@@ -45,6 +45,20 @@ export const site = {
     ],
   },
 
+  // Results section: client testimonial (quote beside a click-to-play video)
+  testimonial: {
+    quote:
+      'I hired Sebastian to completely revolutionize the way we look at strategy. When it comes to solving complex problems that require systems, he’s been our guy. He’s changed our company.',
+    name: 'Ross McDaniel',
+    title: 'Founder, Fencepost',
+    video: {
+      mode: 'player' as const,
+      src: '/media/testimonial-ross.mp4',
+      poster: '/media/testimonial-ross-poster.jpg',
+      aspect: '9 / 16',
+    },
+  },
+
   // Results section: client-provided revenue graph (16:9 image). Placeholder while empty.
   resultsChart: '', // e.g. '/media/case-study-revenue.png'
 
