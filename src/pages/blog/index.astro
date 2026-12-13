@@ -23,7 +23,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month:
               </div>
               <div>
                 <h2>{postTitle(p.data)}</h2>
-                <p class="muted">{p.data.description}</p>
+                {p.data.description && <p class="muted">{p.data.description}</p>}
               </div>
             </a>
           </li>
