@@ -115,13 +115,13 @@ LinkedIn usually requires a personal profile with a real name and some connectio
 | Field | Value |
 |---|---|
 | Name | Predictability Partners |
-| Public URL | `linkedin.com/company/predictabilitypartners` |
+| Public URL | `linkedin.com/company/predictability-partners` |
 | Website | `https://predictabilitypartners.com` |
 | Industry | Business Consulting and Services |
 | Company size | 0–1 employees |
 | Company type | Self-owned (or Privately held) |
-| Logo | PP submark, black on white (export `public/brand/submark-black.svg` to 400x400 PNG; ask me and I'll make it) |
-| Cover | `public/brand/linkedin-banner.png` |
+| Logo | PP submark, black on white |
+| Cover | `public/brand/linkedin-company-cover.png` (1128 x 191, made at 2x) |
 | Button | Visit website, then `https://predictabilitypartners.com/#book` |
 
 **Tagline (120 max)**
@@ -132,13 +132,15 @@ LinkedIn usually requires a personal profile with a real name and some connectio
 
 > Predictability Partners is a fractional CRO practice for B2C businesses doing $500K to $5M in revenue.
 >
-> We turn your own data into a profit-per-customer scoreboard, then coach your team every week toward predictable, profitable growth.
+> I turn your own data into a profit-per-customer scoreboard, then coach you every week toward predictable, profitable growth.
 >
-> Our process: P0 Proof, P1 Predictability, P2 Profitability, P3 Performance.
+> How it works: P0 Proof, P1 Predictability, P2 Profitability, P3 Performance.
 >
-> Our model: a monthly retainer plus a share of net-new profitable revenue, so we earn more only when you do.
+> How I'm paid: a $2,500 monthly retainer plus 10% of net-new profitable revenue. I earn more only when you do.
 >
-> You work directly with the principal, Sebastian Mancuso. No account managers, no handoffs. Every growth decision shows up in your data.
+> You work with me directly. No account managers, no handoffs.
+>
+> On this page: P29, one growth lever at a time, from customer economics to exit value.
 >
 > Book a 20-minute strategy call at predictabilitypartners.com.
 
