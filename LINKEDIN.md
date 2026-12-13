@@ -130,19 +130,9 @@ LinkedIn usually requires a personal profile with a real name and some connectio
 
 **Overview (2,000 max)**
 
-> Predictability Partners is a fractional CRO practice for B2C businesses doing $500K to $5M in revenue.
+> I turn your data into a profit-per-customer scoreboard, then coach you every week to win predictable, profitable growth.
 >
-> I turn your own data into a profit-per-customer scoreboard, then coach you every week toward predictable, profitable growth.
->
-> How it works: P0 Proof, P1 Predictability, P2 Profitability, P3 Performance.
->
-> How I'm paid: a $2,500 monthly retainer plus 10% of net-new profitable revenue. I earn more only when you do.
->
-> You work with me directly. No account managers, no handoffs.
->
-> On this page: P29, one growth lever at a time, from customer economics to exit value.
->
-> Book a 20-minute strategy call at predictabilitypartners.com.
+> Book a 20-minute strategy call: predictabilitypartners.com
 
 **Specialties** (up to 20)
 Fractional CRO, Revenue Strategy, Customer Lifetime Value, Unit Economics, Profitability, Growth Strategy, Marketing Analytics, First-Party Data, B2C, DTC, Founder Coaching
