@@ -13,7 +13,7 @@
   --font: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --max: 1200px;
   --gutter: clamp(16px, 4vw, 48px);
-  --section: clamp(72px, 11vw, 160px);
+  --section: clamp(56px, 7vw, 104px);
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -60,7 +60,7 @@ p { margin: 0; }
 .dark .lede { color: var(--night-ink-2); }
 .muted { color: var(--ink-2); }
 
-.section-head { display: grid; gap: 20px; margin-bottom: clamp(40px, 6vw, 80px); max-width: 760px; }
+.section-head { display: grid; gap: 20px; margin-bottom: clamp(32px, 4vw, 56px); max-width: 760px; }
 
 /* Buttons */
 .btn {

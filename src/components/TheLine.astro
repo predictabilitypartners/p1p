@@ -78,7 +78,7 @@ const p = has ? Math.min(4, Math.max(0, position!)) : 0;
 
   /* Phones: turn the full-size line vertical so the labels fit */
   @media (max-width: 640px) {
-    .tl:not(.mini) { height: 340px; }
+    .tl:not(.mini) { height: 240px; }
     .tl:not(.mini) .rail { left: 14px; right: auto; top: 0; bottom: 0; width: 1.5px; height: auto; }
     .tl:not(.mini) .rail::after { right: auto; left: 50%; top: auto; bottom: 0; transform: translateX(-50%) rotate(135deg); }
     .tl:not(.mini) .fill { left: -0.5px; top: 0; width: 2.5px; height: calc(var(--a) + var(--p) / 4 * var(--span)); }
