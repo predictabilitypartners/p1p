@@ -12,7 +12,8 @@ export const site = {
 
   // Contact
   email: 'inquiries@predictabilitypartners.com',
-  linkedin: 'https://www.linkedin.com/in/2sebastianmancuso',
+  linkedin: 'https://www.linkedin.com/in/2sebastianmancuso', // personal profile: the 'speak with me' line under Book a Call
+  linkedinCompany: 'https://www.linkedin.com/company/predictability-partners/', // company page: footer icon
   governingState: 'South Dakota', // used in Terms of Use
 
   // Booking (Cal.com inline embed)
