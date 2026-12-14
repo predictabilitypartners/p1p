@@ -6,9 +6,9 @@ line: 0.4
 
 As business leaders, we know there's only one thing better than making money: keeping it.
 
-We generally call this profit.
+**[WRITE: one or two sentences that state the payoff up front: lift profit per customer by 10%, and operating profit rises 39%. Your words.]**
 
-But what is profit, and to whom?
+We generally call this profit. But what is profit, and to whom?
 
 Our accountant may call it revenue minus explicit costs, the actual money paid out for wages, rent, materials, utilities, and so on.
 
@@ -22,11 +22,7 @@ So what gives?
 
 Profit Per Customer (PPC).
 
-Before we define profit-per-customer, we must finally understand the real definition of profit itself:
-
 Profit is a stock. Profit per customer is a variable flow into that stock.
-
-And no: profit is not traded on the NASDAQ. More sense-making below.
 
 A stock is a level, like water in a tub. A flow is a rate, like water from a tap.
 
@@ -36,7 +32,7 @@ Take a simple example…
 
 **New customers + Returning customers – Fixed costs = Operating profit**
 
-**New customers:** PPC × number of new customers = what those customers earned or cost you in a set recent period.\
+**New customers:** PPC on day one × number of new customers = what those customers earned or cost you in a set recent period.\
 *Example: 1,000 × $1 = $1K.*
 
 **Returning customers:** how many dollars of value all earlier customers accrued over time, given no further acquisition costs.\
@@ -50,17 +46,13 @@ Take a simple example…
 
 ![Labeled bathtub: Customers, Profit, Fixed costs](/blog/profit-per-customer/profit-bathtub-labeled.png)
 
-Now that we've simplified this complex concept of profit to value in, cost out, the rest is plumbing.
+Value in, cost out. The rest is plumbing.
 
-Now, close your eyes, and shrink the tub.
+Now shrink the tub.
 
 Imagine your customer is taking a bath. Don't make it weird.
 
-Value flows in every time they buy. Cost flows out to win them in the first place.
-
-Profit stock is the sum of all profit-per-customer flows.
-
-The water level is that customer's PPC, and this is how we calculate it:
+Value flows in every time they buy. Cost flows out to win them in the first place. The water level is that customer's PPC, and this is how we calculate it:
 
 **PPC = cLTV – nCAC**
 
@@ -80,13 +72,13 @@ The water level is that customer's PPC, and this is how we calculate it:
 
 Notice something?
 
-On day one, that same customer looked like a $1 customer ($40 margin – $39 to acquire). Your accountant shrugs. Your sales manager wants a new job. Your overzealous business partner says, "I've done worse."
+This is the same $1 customer from the example above. On day one, they looked like a $1 customer ($40 margin – $39 to acquire). Your accountant shrugs. Your sales manager wants a new job. Your overzealous business partner says, "I've done worse."
 
-But they'd all be measuring the tub on the day you turned on the tap. Wait, and the water rises.
+But they'd all be measuring the tub on the day you turned on the tap. Wait, and the water rises to $71.
 
 Here's where the little tubs and the big tub become the same tub…
 
-Every customer tub fills the business tub. Customer economics don't sit next to company results. They are company results, just counted one at a time.
+Profit stock is the sum of all profit-per-customer flows. Every customer tub fills the business tub. Customer economics don't sit next to company results. They are company results, just counted one at a time.
 
 The chain looks like this: Cohorts' PPC → VIPs → Growth Fund
 
