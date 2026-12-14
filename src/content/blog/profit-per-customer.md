@@ -90,7 +90,7 @@ But they'd all be measuring the tub on the day you turned on the tap. Wait, and 
 
 Here's where the little tubs and the big tub become the same tub…
 
-Profit stock is the sum of all profit-per-customer flows. Every customer tub fills the business tub. Customer economics don't sit next to company results. They are company results, just counted one at a time.
+<p class="pull"><strong>Profit stock is the sum of all profit-per-customer flows. Every customer tub fills the business tub. Customer economics don't sit next to company results. <em>They are company results, just counted one at a time.</em></strong></p>
 
 The chain looks like this: Cohorts' PPC → VIPs → Growth Fund
 
