@@ -4,9 +4,9 @@ date: 2026-12-12
 line: 0.4
 ---
 
-As business leaders, we know there's only one thing better than making money: keeping it.
+What if a 10% lift in what each customer is worth turned into a 39% lift in what the business keeps?
 
-**[WRITE: one or two sentences that state the payoff up front: lift profit per customer by 10%, and operating profit rises 39%. Your words.]**
+As business leaders, we know there's only one thing better than making money: keeping it.
 
 We generally call this profit. But what is profit, and to whom?
 
@@ -32,7 +32,7 @@ Take a simple example…
 
 **New customers + Returning customers – Fixed costs = Operating profit**
 
-**New customers:** PPC on day one × number of new customers = what those customers earned or cost you in a set recent period.\
+**New customers:** PPC on the first order × number of new customers = what those customers earned or cost you in a set recent period.\
 *Example: 1,000 × $1 = $1K.*
 
 **Returning customers:** how many dollars of value all earlier customers accrued over time, given no further acquisition costs.\
@@ -72,7 +72,7 @@ Value flows in every time they buy. Cost flows out to win them in the first plac
 
 Notice something?
 
-This is the same $1 customer from the example above. On day one, they looked like a $1 customer ($40 margin – $39 to acquire). Your accountant shrugs. Your sales manager wants a new job. Your overzealous business partner says, "I've done worse."
+This is the same $1 customer from the example above. On the first order, they looked like a $1 customer ($40 margin – $39 to acquire). Your accountant shrugs. Your sales manager wants a new job. Your overzealous business partner says, "I've done worse."
 
 But they'd all be measuring the tub on the day you turned on the tap. Wait, and the water rises to $71.
 
