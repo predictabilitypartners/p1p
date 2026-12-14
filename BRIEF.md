@@ -61,8 +61,30 @@ Footer: (c) 2026 Predictability Partners, LLC + legal links
 - Copy supplied by Sebastian; Claude QAs for clarity and simplicity.
 - Build section by section, review each before moving on.
 
-## Pricing (decided 2026-12-12)
+## Pricing (decided 2026-12-12, baseline settled 2026-12-14)
 - $2,500/month retainer plus 10% of net-new profitable revenue. One number, nothing to negotiate down.
-- Open, to settle before the first contract:
-  - Baseline: same month last year. Trend-adjusted (× pre-engagement growth rate) so fees only count growth beyond the client's existing trajectory?
-  - Trigger for "profitable": MER Δ > 0 (current MER above breakeven MER) in that month?
+- Pitch line: "$2,500 a month, plus 10% of profitable revenue above your own trajectory."
+
+Structure
+- Month 1: build the system. Retainer only, no rev-share.
+- Month 2 on: retainer + 10% of net-new, only in months where MER Δ > 0.
+
+Formulas
+```
+g        = (last 6 months revenue ÷ same 6 months a year earlier) − 1
+Baseline = same month last year × (1 + g)
+Net-new  = Actual − Baseline   (if negative, it's 0)
+Fee      = $2,500 + 10% × Net-new
+```
+
+Rules
+- g is measured before the engagement starts, agreed in P0, capped at ±20%, and locked for 12 months.
+- Sum the 6 months; don't average monthly growth rates.
+- No carry-over: a month below baseline earns nothing and owes nothing.
+- One-off months last year (stockout, viral spike) can be flagged by either side in P0 and adjusted by agreement.
+- Year 2 on: g = 0. Baseline = same month last year (actuals already include my year-1 gains).
+
+Why
+- Same-month-last-year handles seasonality; the 6-month window smooths noise (BFCM, promos, Easter shifts).
+- Max cost of the trend adjustment: 2% of prior-year revenue per year (10% × 20%). Flat clients cost nothing; declining clients pay more.
+- Example: Feb '26 $70K, g = 20% → baseline $84K. Actual $85K → $100 rev-share, not $1,500.
