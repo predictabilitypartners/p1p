@@ -79,6 +79,7 @@ Fee      = $2,500 + 10% × Net-new
 
 Rules
 - g is measured before the engagement starts, agreed in P0, capped at ±20%, and locked for 12 months.
+  - Cap, client line: "If your recent trend is extreme either way, we cap it at 20% so one unusual stretch doesn't set an unfair bar for either of us." (+20% protects me from a spike I can't beat; −20% protects them from paying for a natural rebound.)
 - Sum the 6 months; don't average monthly growth rates.
 - No carry-over: a month below baseline earns nothing and owes nothing.
 - One-off months last year (stockout, viral spike) can be flagged by either side in P0 and adjusted by agreement.
