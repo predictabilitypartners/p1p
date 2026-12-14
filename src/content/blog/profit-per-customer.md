@@ -22,13 +22,15 @@ So what gives?
 
 Profit Per Customer (PPC).
 
-Profit is a stock. Profit per customer is a variable flow into that stock.
+<p class="pull">Profit is a stock. Profit per customer is a variable flow into that stock.</p>
 
 A stock is a level, like water in a tub. A flow is a rate, like water from a tap.
 
 ![Textbook bathtub](/blog/profit-per-customer/textbook-bathtub.png)
 
 Take a simple example…
+
+<div class="math">
 
 **New customers + Returning customers – Fixed costs = Operating profit**
 
@@ -44,15 +46,21 @@ Take a simple example…
 **Operating profit:**\
 *Example: $31K.*
 
+</div>
+
 ![Labeled bathtub: Customers, Profit, Fixed costs](/blog/profit-per-customer/profit-bathtub-labeled.png)
 
 Value in, cost out. The rest is plumbing.
+
+---
 
 Now shrink the tub.
 
 Imagine your customer is taking a bath. Don't make it weird.
 
 Value flows in every time they buy. Cost flows out to win them in the first place. The water level is that customer's PPC, and this is how we calculate it:
+
+<div class="math">
 
 **PPC = cLTV – nCAC**
 
@@ -65,6 +73,8 @@ Value flows in every time they buy. Cost flows out to win them in the first plac
 **PPC:** what's left in the tub.\
 *Example: $110 - $39 = $71*
 
+</div>
+
 <figure>
   <img src="/blog/profit-per-customer/customer-economics-dashboard.png" alt="Customer Economics dashboard" />
   <figcaption>Example data</figcaption>
@@ -72,9 +82,11 @@ Value flows in every time they buy. Cost flows out to win them in the first plac
 
 Notice something?
 
-This is the same $1 customer from the example above. On the first order, they looked like a $1 customer ($40 margin – $39 to acquire). Your accountant shrugs. Your sales manager wants a new job. Your overzealous business partner says, "I've done worse."
+On the first order, they looked like a $1 customer ($40 margin – $39 to acquire). Your accountant shrugs. Your sales manager wants a new job. Your overzealous business partner says, "I've done worse."
 
 But they'd all be measuring the tub on the day you turned on the tap. Wait, and the water rises to $71.
+
+---
 
 Here's where the little tubs and the big tub become the same tub…
 
@@ -87,11 +99,13 @@ The chain looks like this: Cohorts' PPC → VIPs → Growth Fund
 3. VIPs keep the water flowing, and that water becomes your Growth Fund, which you invest in the next profitable cohort.
 4. The tap gets bigger, but the drain stays the same size. Profit outruns revenue.
 
+---
+
 And this is how we finally get out of the "too big" and "too small" trap…
 
 "Too big" says: grow by adding more customers. More strain. "Too small" says: grow by cutting more costs. Less to offer.
 
-The tap says: add more value than cost, then reinvest.
+<p class="pull">The tap says: add more value than cost, then reinvest.</p>
 
 For example, lift PPC across all returning customers by 10%: through better retention, smarter pricing, or a reorder automation that actually works.
 
@@ -99,6 +113,6 @@ The VIPs move from $120K to $132K.
 
 Operating profit moves from $31K to $43K.
 
-A 10% turn of the tap, a 39% rise in profit.
+<p class="pull">A 10% turn of the tap, a 39% rise in profit.</p>
 
 Finders keepers.

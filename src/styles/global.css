@@ -115,6 +115,17 @@ p { margin: 0; }
 .prose figure img { margin: 0; }
 .prose figcaption { margin-top: .6em; font-size: 14px; color: var(--ink-2, #666); }
 
+/* Post rhythm: lede, pull lines, black math panels, dot dividers, wide figures */
+.prose > p:first-child { font-size: clamp(22px, 2.2vw, 26px); font-weight: 500; line-height: 1.35; letter-spacing: -0.01em; }
+.prose .pull { margin: 1.8em 0; font-size: clamp(24px, 2.8vw, 32px); font-weight: 500; line-height: 1.2; letter-spacing: -0.015em; }
+.prose .math { margin: 2em -32px; padding: 32px; background: var(--ink); color: var(--paper); font-variant-numeric: tabular-nums; }
+.prose .math > * + * { margin-top: 1em; }
+.prose .math > :first-child { font-size: 1.1em; padding-bottom: 1em; border-bottom: 1px solid #333; }
+.prose .math em { color: #b5b3ac; }
+.prose hr { border: 0; height: 8px; width: 8px; border-radius: 50%; background: var(--red, #d6341f); margin: 3em auto; }
+.prose p:has(> img:only-child), .prose figure { width: min(920px, 100vw - 2 * var(--gutter)); margin-left: 50%; transform: translateX(-50%); }
+@media (max-width: 760px) { .prose .math { margin-left: 0; margin-right: 0; padding: 24px; } }
+
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 16px; top: 16px; z-index: 100; background: var(--ink); color: var(--paper); padding: 10px 14px; }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
