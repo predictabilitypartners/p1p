@@ -62,8 +62,8 @@ Footer: (c) 2026 Predictability Partners, LLC + legal links
 - Build section by section, review each before moving on.
 
 ## Pricing (decided 2026-12-12, baseline settled 2026-12-14)
-- $2,500/month retainer plus 10% of net-new profitable revenue. One number, nothing to negotiate down.
-- Pitch line: "$2,500 a month, plus 10% of profitable revenue above your own trajectory."
+- $3,500/month retainer plus 10% of net-new profitable revenue. One number, nothing to negotiate down.
+- Pitch line: "$3,500 a month, plus 10% of profitable revenue above your own trajectory."
 
 Structure
 - Month 1: build the system. Retainer only, no rev-share.
@@ -74,7 +74,7 @@ Formulas
 g        = (last 6 months revenue ÷ same 6 months a year earlier) − 1
 Baseline = same month last year × (1 + g)
 Net-new  = Actual − Baseline   (if negative, it's 0)
-Fee      = $2,500 + 10% × Net-new
+Fee      = $3,500 + 10% × Net-new
 ```
 
 Rules
