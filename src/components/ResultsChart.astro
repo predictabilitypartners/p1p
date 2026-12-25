@@ -1,0 +1,18 @@
+---
+// ARCHIVED 2026-12-25: removed from the homepage while waiting on client sign-off and data.
+// To restore: import this in src/pages/index.astro, place <ResultsChart /> above the testimonial
+// in #results, and set the section heading back to "Proof, in numbers and in words."
+import { site } from '../site.config';
+---
+<figure class="chart">
+  <figcaption class="lede">A B2C brand grew from $X to $Y in 14 months and raised an eight-figure Series A.</figcaption>
+  {site.resultsChart
+    ? <img src={site.resultsChart} alt="Revenue growth from $X to $Y over 14 months" loading="lazy" />
+    : <div class="ph">Client revenue graph<br />16:9 image</div>}
+</figure>
+
+<style>
+  .chart { margin: 0 0 clamp(48px, 6vw, 80px); }
+  .chart figcaption { margin-bottom: 28px; }
+  .chart > img, .chart > .ph { aspect-ratio: 16 / 9; width: 100%; object-fit: contain; }
+</style>
