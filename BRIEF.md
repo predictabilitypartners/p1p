@@ -89,3 +89,13 @@ Why
 - Same-month-last-year handles seasonality; the 6-month window smooths noise (BFCM, promos, Easter shifts).
 - Max cost of the trend adjustment: 2% of prior-year revenue per year (10% × 20%). Flat clients cost nothing; declining clients pay more.
 - Example: Feb '26 $70K, g = 20% → baseline $84K. Actual $85K → $100 rev-share, not $1,500.
+
+## Founding client offer (decided 2026-12-25)
+One spot, January 2027. Goal is proof (a named case study), not income.
+- Month 1: I build the system. No fee.
+- Next 90 days: no retainer. 10% of net-new revenue above baseline (same formula and g rules as Pricing), only in months with Δ > 0.
+- After 90 days, lift: convert to standard terms ($3,500/mo + 10%). No lift: both walk; they keep the system.
+- Lift but they don't convert: the 10% stops when they stop (accepted exposure; enforcing a tail isn't worth it).
+- Non-negotiable, agreed at kickoff: if it works, they're a named case study.
+- Referral fee: $3,500, paid when the client converts to standard terms.
+- Pick the client for proof: big enough that lift is visible, willing to be named.
