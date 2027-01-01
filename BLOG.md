@@ -4,6 +4,8 @@ Each post takes one topic, places it on The Line, and answers: how does it move 
 
 **The Line:** Customer Economics → Contribution Margin → Predictable, Profitable Revenue → Enterprise Value → Exit Value
 
+What's planned next lives in `BACKLOG.md`.
+
 ## Workflow
 1. Sebastian drafts the post in Claude.
 2. Claude QAs it for clarity and simplicity, keeping his voice, and drafts a separate LinkedIn version.
