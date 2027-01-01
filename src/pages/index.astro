@@ -18,13 +18,13 @@ const why = [
 
 // Anonymized client results: each line is the claim, the chart below it is the proof.
 const cases = [
-  { stat: '+31%', claim: 'A $3.8M D2C brand grew <strong>31%</strong> in 12 months and stayed <strong>contribution-positive every single day</strong>.',
+  { claim: 'A $3.8M D2C brand grew <strong>31%</strong> in 12 months and stayed <strong>contribution-positive every single day</strong>.',
     chart: 'https://native-cay.metabaseapp.com/public/question/8abd9eef-1ef3-4b57-87d5-b7b6c873ad67',
     label: 'Current MER versus breakeven MER, day 1 to 365' },
-  { stat: '+79%', claim: 'A $960K home services company grew <strong>79%</strong> in 12 months, with <strong>68%</strong> of new customers finding it organically.',
+  { claim: 'A $960K home services company grew <strong>79%</strong> in 12 months, with <strong>68%</strong> of new customers finding it organically.',
     chart: 'https://native-cay.metabaseapp.com/public/question/c1cd3d3d-ff08-4bae-a012-45307b0a548c',
     label: 'Year-over-year revenue trend, rolling 30 days' },
-  { stat: '5.57', unit: 'MER', claim: 'The $550K e-commerce arm of an 8-figure company earned a <strong>5.57 MER</strong> over 12 months.',
+  { claim: 'The $550K e-commerce arm of an 8-figure company earned a <strong>5.57 MER</strong> over 12 months.',
     chart: 'https://native-cay.metabaseapp.com/public/question/35e8dbbb-475a-44bc-851d-3cb408bb16e3',
     label: '12-month MER, day 1 to 365' },
 ];
@@ -61,7 +61,6 @@ const cases = [
       <ol class="cases">
         {cases.map((c) => (
           <li>
-            <p class="stat">{c.stat}{c.unit && <span class="unit">{c.unit}</span>}</p>
             <p class="lede claim" set:html={c.claim} />
             <iframe src={c.chart} aria-label={c.label} loading="lazy" allowtransparency></iframe>
           </li>
@@ -134,8 +133,6 @@ const cases = [
   #results h2 { text-wrap: balance; }
   .cases { list-style: none; padding: 0; margin: 0 0 clamp(56px, 7vw, 96px); display: grid; gap: clamp(48px, 6vw, 80px); }
   .cases .lede { max-width: 48ch; margin-bottom: 24px; }
-  .stat { margin: 0 0 16px; font-size: clamp(56px, 7vw, 96px); line-height: 1; letter-spacing: -0.035em; font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; }
-  .stat .unit { margin-left: 0.2em; font-size: 0.4em; letter-spacing: 0; color: var(--ink-3); }
   .claim :global(strong) { color: var(--ink); font-weight: 600; }
   .cases iframe { display: block; width: 100%; height: 450px; border: 1px solid var(--rule); background: #fff; }
   @media (max-width: 760px) { .cases iframe { height: 360px; } }
